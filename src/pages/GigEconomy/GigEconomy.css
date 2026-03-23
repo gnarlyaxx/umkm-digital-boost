@@ -1,0 +1,313 @@
+.gig-economy {
+  animation: fadeIn 0.4s ease;
+}
+
+.gig__header {
+  margin-bottom: var(--sp-6);
+}
+
+.gig__title {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  margin-bottom: var(--sp-2);
+}
+
+.gig__subtitle {
+  color: var(--text-tertiary);
+}
+
+/* Tabs */
+.gig__tabs {
+  display: flex;
+  gap: var(--sp-1);
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-1);
+  margin-bottom: var(--sp-6);
+  width: fit-content;
+}
+
+.gig__tab {
+  padding: var(--sp-2) var(--sp-5);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.gig__tab:hover {
+  color: var(--text-primary);
+}
+
+.gig__tab--active {
+  background: var(--primary-gradient);
+  color: white;
+}
+
+/* Filters */
+.gig__filters {
+  display: flex;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-6);
+  flex-wrap: wrap;
+}
+
+.gig__filter-select {
+  min-width: 160px;
+}
+
+/* Job Listings */
+.gig__jobs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-8);
+}
+
+.job-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-5);
+  transition: all var(--transition-base);
+  animation: slideUp 0.5s ease backwards;
+  cursor: pointer;
+}
+
+.job-card:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.job-card__main {
+  flex: 1;
+}
+
+.job-card__top {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.job-card__title {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.job-card__company {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-bottom: var(--sp-3);
+}
+
+.job-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.job-card__meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.job-card__skills {
+  display: flex;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.job-card__desc {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-top: var(--sp-3);
+  line-height: 1.5;
+}
+
+/* Match Score */
+.match-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-shrink: 0;
+}
+
+.match-score__circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  position: relative;
+}
+
+.match-score__circle svg {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  transform: rotate(-90deg);
+}
+
+.match-score__circle circle {
+  fill: none;
+  stroke-width: 3;
+}
+
+.match-score__circle .track { stroke: var(--bg-tertiary); }
+.match-score__circle .fill { stroke-linecap: round; transition: stroke-dashoffset 0.8s ease; }
+
+.match-score__label {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+}
+
+/* Talent Cards */
+.gig__talents {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--sp-5);
+}
+
+.talent-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+  text-align: center;
+  transition: all var(--transition-base);
+  animation: slideUp 0.5s ease backwards;
+}
+
+.talent-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.talent-card__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: white;
+  margin: 0 auto var(--sp-4);
+}
+
+.talent-card__name {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--sp-2);
+}
+
+.talent-card__bio {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-bottom: var(--sp-4);
+  line-height: 1.5;
+}
+
+.talent-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  justify-content: center;
+  margin-bottom: var(--sp-4);
+}
+
+.talent-card__stats {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-6);
+  margin-bottom: var(--sp-5);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border-primary);
+}
+
+.talent-card__stat-value {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.talent-card__stat-label {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+}
+
+/* Post Job Form */
+.gig__post-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-8);
+}
+
+.gig__post-title {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  margin-bottom: var(--sp-6);
+}
+
+.gig__post-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-5);
+  margin-bottom: var(--sp-6);
+}
+
+.gig__post-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.gig__post-group--full {
+  grid-column: span 2;
+}
+
+.gig__post-label {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.gig__post-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+@media (max-width: 768px) {
+  .job-card { flex-direction: column; }
+  .match-score { flex-direction: row; }
+  .gig__tabs { width: 100%; }
+  .gig__tab { flex: 1; text-align: center; }
+  .gig__post-grid { grid-template-columns: 1fr; }
+  .gig__post-group--full { grid-column: span 1; }
+  .gig__filters { flex-direction: column; }
+  .gig__filter-select { width: 100%; }
+}
